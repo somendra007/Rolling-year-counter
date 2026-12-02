@@ -2,7 +2,7 @@
 
 A smooth, odometer-style year animation for reels, YouTube intros and video edits. Enter two years, press play, and watch the digits roll from one to the other with motion blur, then land with a soft glow and an optional caption.
 
-**🔗 Live demo:** https://somendra007.github.io/rolling-year-counter/
+**🔗 Live demo:** https://somendra007.github.io/Rolling-year-counter/
 
 Single HTML file. No install, no build step.
 
